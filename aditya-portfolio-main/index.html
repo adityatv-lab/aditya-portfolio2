@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aditya TV | Singularity Protocol</title>
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="shortcut icon" href="assets/images/favicon.png" type="image/x-icon">
+</head>
+<body>
+    <div class="grid-background"></div>
+    <div class="glow-cursor"></div>
+
+    <nav id="header">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <p class="nav-name">ADITYA TV</p><span>.</span>
+            </div>
+            <div class="nav-menu" id="myNavMenu">
+                <ul class="nav_menu_list">
+                    <li class="nav_list"><a href="#home" class="nav-link active-link" data-text="HOME">HOME</a></li>
+                    <li class="nav_list"><a href="#about" class="nav-link" data-text="ABOUT">ABOUT</a></li>
+                    <li class="nav_list"><a href="#projects" class="nav-link" data-text="PROJECTS">PROJECTS</a></li>
+                    <li class="nav_list"><a href="#contact" class="nav-link" data-text="CONTACT">CONTACT</a></li>
+                </ul>
+            </div>
+            <div class="nav-menu-btn"><i class="uil uil-bars" onclick="myMenuFunction()"></i></div>
+        </div>
+    </nav>
+
+    <main class="wrapper">
+        <section class="featured-box" id="home">
+            <div class="featured-text">
+                <div class="hero-text-content">
+                    <h1 class="hero-title">I'm a <span class="typedText"></span></h1>
+                    <p class="hero-description">B.Tech CSBS student engineering full-stack realities and decoding the complexities of AI & Machine Learning.</p>
+                    <div class="social_icons">
+                        <a href="https://www.linkedin.com/in/aditiya-tv-9ba0982b5/" target="_blank"><div class="icon"><i class="uil uil-linkedin-alt"></i></div></a>
+                        <a href="https://github.com/adityatv-lab" target="_blank"><div class="icon"><i class="uil uil-github-alt"></i></div></a>
+                    </div>
+                </div>
+            </div>
+            <div class="featured-image">
+                <div class="image-container">
+                    <div class="image"><img src="assets/images/avatar.jpg" alt="avatar"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <div class="top-header"><h1>[ ABOUT_ME ]</h1></div>
+            <div class="about-container">
+                <div class="about-text">
+                    <h3>Core Matrix</h3>
+                    <p>I am pursuing a B.Tech in Computer Science and Business Systems, focusing on the synthesis of robust code and strategic business logic. My expertise lies in full-stack development with the MERN stack and algorithmic problem-solving in C++ and Python.</p>
+                </div>
+                <div class="about-btn">
+                    <a href="assets/cv.pdf" download><button class="btn">Download CV <i class="uil uil-import"></i></button></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="projects">
+            <div class="top-header"><h1>[ PROJECT_LOGS ]</h1></div>
+            <div class="project-container">
+                <a href="https://yelpcamp-z5vj.onrender.com" target="_blank" class="project-link-wrapper">
+                    <div class="project-box">
+                        <img src="assets/images/YelpCamp.png" alt="YelpCamp">
+                        <div class="project-info">
+                            <h3>YelpCamp</h3>
+                            <p>Full-stack web application for campground reviews with user authentication.</p>
+                            <span class="access-text">Access Project</span>
+                        </div>
+                    </div>
+                </a>
+                <a href="https://adityatv-lab.github.io/glass-calculator/" target="_blank" class="project-link-wrapper">
+                    <div class="project-box">
+                        <img src="assets/images/calculator.jpg" alt="Calculator">
+                        <div class="project-info">
+                            <h3>iOS Calculator</h3>
+                            <p>A pixel-perfect clone of the iOS calculator with a responsive UI.</p>
+                            <span class="access-text">Access Project</span>
+                        </div>
+                    </div>
+                </a>
+                <a href="https://adityatv-lab.github.io/Clock-3d/" target="_blank" class="project-link-wrapper">
+                    <div class="project-box">
+                        <img src="assets/images/clock.jpg" alt="3D Clock">
+                        <div class="project-info">
+                            <h3>3D Clock</h3>
+                            <p>An interactive 3D clock rendered with WebGL and Three.js.</p>
+                            <span class="access-text">Access Project</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section class="section" id="contact">
+            <div class="top-header"><h1>[ CONTACT ]</h1></div>
+            <form action="https://formspree.io/f/xnnbokop" method="POST" class="contact-form">
+                <div class="input-group">
+                    <input type="text" name="name" id="name" required>
+                    <label for="name">Name</label>
+                </div>
+                <div class="input-group">
+                    <input type="email" name="email" id="email" required>
+                    <label for="email">Email</label>
+                </div>
+                <div class="input-group">
+                    <textarea name="message" id="message" rows="5" required></textarea>
+                    <label for="message">Message</label>
+                </div>
+                <button class="btn" type="submit">Send Message <i class="uil uil-message"></i></button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Aditya TV | All Rights Reserved</p>
+    </footer>
+
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
